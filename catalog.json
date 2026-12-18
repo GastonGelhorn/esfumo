@@ -1,0 +1,224 @@
+[
+  {
+    "name": "composer",
+    "version": "2.11.4",
+    "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+    "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de"
+  },
+  {
+    "name": "elasticsearch",
+    "version": "6.8.2",
+    "url": "https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-oss-6.8.2.tar.gz",
+    "sha256": "34aaf5b67b4dfefdd31d251b63006dda8e8a43b12313f33e1d78a91221ac9ca0"
+  },
+  {
+    "name": "mariadb",
+    "version": "10.11.20",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mariadb-10.11.20-r4/mariadb-10.11.20-macos-arm64.tar.xz",
+    "sha256": "767b711b43558c3f761f3c7ac5d3fbb1bf0f3272056c70484c3bc097dcf405b5"
+  },
+  {
+    "name": "mariadb",
+    "version": "11.4.14",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mariadb-11.4.14-r3/mariadb-11.4.14-macos-arm64.tar.xz",
+    "sha256": "48baca29f883813132ed663fc7ddaad88b64b06b584dfa32c421f69690744c3f"
+  },
+  {
+    "name": "mariadb",
+    "version": "11.8.10",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mariadb-11.8.10-r4/mariadb-11.8.10-macos-arm64.tar.xz",
+    "sha256": "65c467337d9cf4b325d4df0709555761b85a15a3cc4b8845a5b8a80a5f7ff381"
+  },
+  {
+    "name": "mariadb",
+    "version": "12.3.4",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mariadb-12.3.4-r4/mariadb-12.3.4-macos-arm64.tar.xz",
+    "sha256": "ed064e94f00c78fba4533f75e5516dca817eb76e2a85dfefcd473ae99eace8ca"
+  },
+  {
+    "name": "mysql",
+    "version": "8.0.46",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mysql-8.0.46-r1/mysql-8.0.46-macos-arm64.tar.xz",
+    "sha256": "52dfc71da433e83c8377026da348ccea23ea258909a44fbe07cac3d98fadb9ad"
+  },
+  {
+    "name": "mysql",
+    "version": "8.4.13",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mysql-8.4.13-r1/mysql-8.4.13-macos-arm64.tar.xz",
+    "sha256": "b20640b5ec8f687464fd1ed1ae289c73dc0028f055dc4d75350207b97aa1a0af"
+  },
+  {
+    "name": "mysql",
+    "version": "9.7.4",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/mysql-9.7.4-r1/mysql-9.7.4-macos-arm64.tar.xz",
+    "sha256": "5be939a485868444cdb73df10e8ed06589beced9ba8cd6ce3272ea780eb07d03"
+  },
+  {
+    "name": "nginx",
+    "version": "1.30.9",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/nginx-1.30.9-r2/nginx-1.30.9-macos-arm64.tar.xz",
+    "sha256": "c82c18a3abf493694376948606a16fdde98b73abeb76905fa267835e575c68fb"
+  },
+  {
+    "name": "node",
+    "version": "22.24.0",
+    "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.xz",
+    "sha256": "f9ae3f7a1f6b2824904a30a5c9bb0b9cd9ef0d8fbc1f1c9545adaa5bc8f071b8"
+  },
+  {
+    "name": "node",
+    "version": "24.24.0",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.xz",
+    "sha256": "b44dda7ea8b483f634fc68905757ce3f75f20a52467d748a12dfc364eb605960"
+  },
+  {
+    "name": "node",
+    "version": "26.15.0",
+    "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.xz",
+    "sha256": "301ba5407ac685098145d542eebcba79937595064d4b65a57a94321821c2cf1f"
+  },
+  {
+    "name": "php",
+    "version": "8.2.36",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/php-8.2.36-r16/php-8.2.36-macos-arm64.tar.xz",
+    "sha256": "055905506b1fd918a5ee14790f3ac55cffda11c83e53116c2ff789f9e0245764"
+  },
+  {
+    "name": "php",
+    "version": "8.3.37",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/php-8.3.37-r16/php-8.3.37-macos-arm64.tar.xz",
+    "sha256": "eb7ac2c3bb08a823cc5c53f201cc69efaf4f3a0e2cca48da6601b4999ac7650b"
+  },
+  {
+    "name": "php",
+    "version": "8.4.28",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/php-8.4.28-r16/php-8.4.28-macos-arm64.tar.xz",
+    "sha256": "20cfca0d233b25d45a89dab4e0cd3b8c0423d35e4b493f7fc0b783c772a98df7"
+  },
+  {
+    "name": "php",
+    "version": "8.5.13",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/php-8.5.13-r16/php-8.5.13-macos-arm64.tar.xz",
+    "sha256": "3b37089c7bb2d4baff3779cd8cb273a0a2e2fa2df78d75d28c9b20f93b9f9a2a"
+  },
+  {
+    "name": "php",
+    "version": "8.6.0",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/php-8.6.0-r17/php-8.6.0-macos-arm64.tar.xz",
+    "sha256": "e6f03dd52d282cb6bd26e3c7c0f13881c5ad064380c1478f095dce15daf5aad0"
+  },
+  {
+    "name": "postgresql",
+    "version": "14.25",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-14.25-r3/postgresql-14.25-macos-arm64.tar.xz",
+    "sha256": "b8fec7b0db9d7fc19c77268d773e4799de7fee6649bec3cd8a3f67f55fbd401f"
+  },
+  {
+    "name": "postgresql",
+    "version": "15.20",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-15.20-r7/postgresql-15.20-macos-arm64.tar.xz",
+    "sha256": "f2063e0c3eaece4131a82a1e757edeb5adf9cfbe25cd5e3a4b78014b2f0c3086"
+  },
+  {
+    "name": "postgresql",
+    "version": "16.16",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-16.16-r7/postgresql-16.16-macos-arm64.tar.xz",
+    "sha256": "2f1399ba21e4208c1516891594c0a78a476f15965bc08c522a17d26c052ae190"
+  },
+  {
+    "name": "postgresql",
+    "version": "17.12",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-17.12-r7/postgresql-17.12-macos-arm64.tar.xz",
+    "sha256": "0dd503679b665b2729b2df1d8fef56ad040a8cdbc60e08d75a6e5478c2287548"
+  },
+  {
+    "name": "postgresql",
+    "version": "18.7",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-18.7-r7/postgresql-18.7-macos-arm64.tar.xz",
+    "sha256": "74249b9ee77e4a4fac9de2acf74c29f663364fce18cdab930c7777ff2dc25666"
+  },
+  {
+    "name": "postgresql",
+    "version": "19.0",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/postgresql-19.0-r7/postgresql-19.0-macos-arm64.tar.xz",
+    "sha256": "6ec4e6ba4a26fd962852b9ef3b9021ff37d006ce45adb33e6b10c77e54524398"
+  },
+  {
+    "name": "redis",
+    "version": "7.2.17",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/redis-7.2.17-r3/redis-7.2.17-macos-arm64.tar.xz",
+    "sha256": "65168e8c0c7e3b10748cad4f3d6a1a3a908cc9b094216fc3a381a4f45c391836"
+  },
+  {
+    "name": "redis",
+    "version": "8.12.2",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/redis-8.12.2-r3/redis-8.12.2-macos-arm64.tar.xz",
+    "sha256": "842a3fcaedf7397b6084618da7ae5f3553cfc805e2a6bfd0b289b62fe3127d34"
+  },
+  {
+    "name": "redis",
+    "version": "8.2.13",
+    "url": "https://github.com/NexusLocal/binaries/releases/download/redis-8.2.13-r3/redis-8.2.13-macos-arm64.tar.xz",
+    "sha256": "3f5df870ebc6362fec8244e9e10e698baac504b58e31908c6c63396cb6ace72f"
+  },
+  {
+    "name": "wp-cli",
+    "version": "2.12.0",
+    "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+    "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c"
+  },
+  {
+    "name": "python",
+    "version": "3.11.18",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.11.18%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "4b206adc9ae9d1e0cb8047e46321f441a1161f5aa894b9ec4a9aa2a48b7b120b"
+  },
+  {
+    "name": "python",
+    "version": "3.12.16",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "3bd0bed8be496ce15ab7cd4e6d0426a43d72c238c3e101a618f078b8204ce937"
+  },
+  {
+    "name": "python",
+    "version": "3.13.18",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "20f92cc152f5aa46ea47acace237833feb7c1b2a538e7845cca186aa69f99041"
+  },
+  {
+    "name": "python",
+    "version": "3.14.11",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "fc033ff8bcac2d58601590d86883d681631f3482132c143672e7fc3179954c47"
+  },
+  {
+    "name": "uv",
+    "version": "0.13.15",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz",
+    "sha256": "fd5de59c5e2bb987ee79ecfc4176973a0ad0befa8a8833e2dbf09a17678a6c21"
+  },
+  {
+    "name": "pnpm",
+    "version": "12.29.0",
+    "url": "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-darwin-arm64.tar.gz",
+    "sha256": "4718bb2908ac21ceab16abc4d9d075d9ef4c4998982e95b334846f9386381a52"
+  },
+  {
+    "name": "phpredis-src",
+    "version": "6.3.0",
+    "url": "https://codeload.github.com/phpredis/phpredis/tar.gz/refs/tags/6.3.0",
+    "sha256": "cb8f81df1a275599e4f8ddcfec7e1f65ed1953e6f5673649149fd680ebff4cad"
+  },
+  {
+    "name": "lz4-src",
+    "version": "1.10.0",
+    "url": "https://codeload.github.com/lz4/lz4/tar.gz/refs/tags/v1.10.0",
+    "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b"
+  },
+  {
+    "name": "sqlite-src",
+    "version": "3.54.1",
+    "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
+    "sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9"
+  }
+]

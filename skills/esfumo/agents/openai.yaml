@@ -1,0 +1,6 @@
+interface:
+  display_name: "Esfumo"
+  short_description: "Run local tests, builds and ephemeral environments"
+  default_prompt: "Use $esfumo to verify this project with its relevant tests."
+policy:
+  allow_implicit_invocation: true
